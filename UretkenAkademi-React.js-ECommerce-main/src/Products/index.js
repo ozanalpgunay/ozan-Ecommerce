@@ -1,0 +1,6 @@
+export { default as Products } from './Products'
+export { default as Product } from './Product'
+export { default as ProductCard } from './ProductCard'
+export { default as ProductTemplate } from './ProductTemplate'
+export { default as Categories } from './Categories'
+export { default as Category } from './Category'
